@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-br" data-bs-theme="dark">
 
 <head>
     <meta charset="utf-8">
@@ -15,7 +15,7 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <title>Cafeteria Aroma</title>
+    <title>PC-Express</title>
 </head>
 
 <body>
@@ -23,10 +23,10 @@
     <nav class="navbar sticky-top">
         <div class="container">
             <a href="#" class="navbar-brand">
-                <i class="bi bi-cup-hot-fill"></i> Café Aroma
+                <i class="bi bi-cpu-fill"></i> PC-Express
             </a>
             <button class="btn btn-carrinho" data-bs-toggle="offcanvas" data-bs-target="#carrinho">
-                <i class="bi bi-bag"></i>
+                <i class="bi bi-cart3"></i>
                 <span id="contador" class="badge">0</span>
             </button>
         </div>
@@ -34,29 +34,35 @@
 
     <header class="banner">
         <div class="container">
-            <span class="tag">Torra artesanal</span>
-            <h1>O café perfeito<br>para o seu dia</h1>
-            <p>Escolha sua bebida favorita e monte o seu pedido.</p>
-            <a href="#cardapio" class="btn btn-cafe">Ver cardápio.</a>
+            <span class="tag"><i class="bi bi-lightning-charge-fill"></i> Hardware de alto desempenho</span>
+            <h1>A melhor loja virtual de<br><span>computadores</span> da internet</h1>
+            <p>Escolha a peça que você tanto sonha e monte o seu setup.</p>
+            <a href="#produtos" class="btn btn-pc">Ver produtos</a>
         </div>
     </header>
 
-    <main id="cardapio" class="container py-5">
-        <h2 class="titulo-secao">Nosso <span class="espaco">car</span>dápio</h2>
+    <main id="produtos" class="container py-5">
+        <h2 class="titulo-secao">Nossos <span>Produtos</span></h2>
         <div id="lista-produtos" class="row g-4">
 
         </div>
     </main>
 
-    <div class="modal fade" id="modalProduto" tabindex="1">
+    <footer class="rodape">
+        <div class="container text-center">
+            <i class="bi bi-cpu-fill"></i> PC-Express &mdash; peças para o seu setup
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalProduto" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
-                <img id="modal-image" src="" alt="" class="modal-img">
-                <button type="button" class="btn-close btn-fechar"></button>
+                <img id="modal-img" src="" alt="" class="modal-img">
+                <button id="botao-fechar" type="button" class="btn-close btn-fechar" data-bs-dismiss="modal"></button>
 
                 <div class="modal-body">
                     <h3 id="modal-nome"></h3>
-                    <p id="modal-descricao" class="text-muted"></p>
+                    <p id="modal-descricao" class="text-body-secondary"></p>
 
                     <div class="d-flex justify-content-between align-items-center">
                         <span id="modal-preco" class="preco"></span>
@@ -72,7 +78,7 @@
                     <button id="btn-remover" class="btn btn-outline-danger">
                         <i class="bi bi-trash"></i>
                     </button>
-                    <button id="btn-adicionar" class="btn btn-cafe flex-grow-1">Adicionar ao carrinho</button>
+                    <button id="btn-adicionar" class="btn btn-pc flex-grow-1">Adicionar ao carrinho</button>
                 </div>
             </div>
         </div>
@@ -80,7 +86,7 @@
 
     <div class="offcanvas offcanvas-end" id="carrinho">
         <div class="offcanvas-header">
-            <h5><i class="bi bi-bag"> Meu Carrinho</i></h5>
+            <h5><i class="bi bi-cart3"></i> Meu Carrinho</h5>
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
         </div>
 
@@ -95,7 +101,7 @@
                 <strong id="total">R$ 0,00</strong>
             </div>
             <button id="btn-limpar" class="btn btn-outline-secondary w-100 mb-2">Limpar carrinho</button>
-            <button id="btn-finalizar" class="btn btn-cafe w-100">Finalizar pedido</button>
+            <button id="btn-finalizar" class="btn btn-pc w-100">Finalizar pedido</button>
         </div>
     </div>
 
